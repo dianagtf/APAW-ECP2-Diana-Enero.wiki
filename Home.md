@@ -19,7 +19,7 @@
 ## API REST  
 
 ## Issue#01: Crear nuevo "Professional" POST /professionals  
-  Se puede poner varias veces la misma ciudad, pero no dejar vacío el teléfono, ni repetirlo.  
+  Se puede poner varias veces el mismo professional.  
 
 Ejemplo: CREATE/professionals  
 
@@ -30,9 +30,20 @@ Ejemplo: CREATE/professionals
 
 ## Issue#02: Leer "Professional" GET /professionals/{phone}    
 
-Ejemplo: CREATE/professionals/11111  
+Ejemplo: GET /professionals/11111  
 
 
 | Entrada                        | Respuesta       | Respuesta sin fecha                                         |
 |--------------------------------|-----------------|-------------------------------------------------------------|
-|  | `Ok(200)` | `BAD_REQUEST(400)`   `{"error":"ProfessionalNotFoundException}` `{"error": "RequestInvalidException"}` | 
+|  | `Ok(200)` | `BAD_REQUEST(400)`   `{"error":"ProfessionalNotFoundException}` `{"error": "RequestInvalidException"}` |
+
+## Issue#03: Crear nuevo "Order" POST /orders  
+  Se puede poner varias veces el mismo order.  
+
+Ejemplo: CREATE/orders  
+
+
+| Entrada                        | Respuesta       | Respuesta sin fecha                                         |
+|--------------------------------|-----------------|-------------------------------------------------------------|
+| `id` `String` de la order  | `CREATED (201)` | `BAD_REQUEST(400)`   `{"error":"ProfessionalIDNotFoundException}` `{"error": "RequestInvalidException"}` | 
+ 
