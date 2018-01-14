@@ -45,7 +45,7 @@ Ejemplo: CREATE/orders
 
 | Entrada                        | Respuesta       | Respuesta sin order                                         |
 |--------------------------------|-----------------|-------------------------------------------------------------|
-| `id` `String` de la order  | `CREATED (201)` | `BAD_REQUEST(400)`   `{"error":"ProfessionalPhoneNotFoundException}` `{"error": "RequestInvalidException"}` | 
+| `amount` `String` de la order  | `CREATED (201)` | `BAD_REQUEST(400)`   `{"error":"ProfessionalPhoneNotFoundException}` `{"error": "RequestInvalidException"}` | 
 
 ## Issue#04: Leer "Order" GET /orders/{id}    
 
