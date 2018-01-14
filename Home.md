@@ -45,5 +45,16 @@ Ejemplo: CREATE/orders
 
 | Entrada                        | Respuesta       | Respuesta sin fecha                                         |
 |--------------------------------|-----------------|-------------------------------------------------------------|
-| `id` `String` de la order  | `CREATED (201)` | `BAD_REQUEST(400)`   `{"error":"ProfessionalIDNotFoundException}` `{"error": "RequestInvalidException"}` | 
+| `id` `String` de la order  | `CREATED (201)` | `BAD_REQUEST(400)`   `{"error":"ProfessionalPhoneNotFoundException}` `{"error": "RequestInvalidException"}` | 
+
+## Issue#04: Leer "Order" GET /orders/{id}    
+
+Ejemplo: GET /orders/1  
+
+
+| Entrada                        | Respuesta       | Respuesta sin fecha                                         |
+|--------------------------------|-----------------|-------------------------------------------------------------|
+|  | `Ok(200)` | `BAD_REQUEST(400)`   `{"error":"OrderIdNotFoundException}` `{"error": "RequestInvalidException"}` |
+
+
  
