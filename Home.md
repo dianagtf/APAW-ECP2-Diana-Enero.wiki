@@ -1,6 +1,6 @@
 # Arquitectura de un mini API-Rest simulado  
 ## Estado del código  
-![TravisCI](https://travis-ci.org/dianagtf/APAW-ECP2-Diana-Enero.svg?branch=develop)
+![TravisCI](https://travis-ci.org/dianagtf/APAW-ECP2-Diana-Enero.svg?branch=master)
 
 ## Tecnologías necesarias  
 * Java  
